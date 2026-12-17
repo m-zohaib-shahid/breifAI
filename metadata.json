@@ -1,0 +1,6 @@
+{
+  "name": "BriefAI - Audio Morning Briefing",
+  "description": "Your personalized morning audio briefing with weather, curated headlines, markets, and synchronized transcripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

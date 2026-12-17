@@ -1,0 +1,87 @@
+topics:
+  ai:
+    llm: 1.0
+    artificial intelligence: 1.0
+    machine learning: 0.9
+    neural: 0.8
+    transformer: 0.85
+    openai: 0.75
+    gemini: 0.75
+    inference: 0.7
+    model: 0.5
+  python:
+    python: 1.0
+    fastapi: 0.95
+    pydantic: 0.9
+    asyncio: 0.85
+    sqlalchemy: 0.85
+    pytest: 0.8
+    mypy: 0.8
+    ruff: 0.75
+  startups:
+    startup: 1.0
+    seed round: 0.95
+    series a: 0.95
+    venture capital: 0.9
+    founder: 0.85
+    yc: 0.8
+    Bootstrapped: 0.75
+    fundraising: 0.8
+  web:
+    typescript: 0.95
+    react: 0.95
+    browser: 0.8
+    vite: 0.85
+    css: 0.75
+    wasm: 0.85
+    http: 0.75
+    frontend: 0.85
+  mobile:
+    flutter: 1.0
+    android: 0.9
+    ios: 0.9
+    swift: 0.8
+    kotlin: 0.8
+    dart: 0.85
+    mobile: 0.85
+  tech:
+    software: 0.85
+    cloud: 0.8
+    security: 0.85
+    chip: 0.8
+    quantum: 0.85
+    open source: 0.9
+    api: 0.8
+  world:
+    summit: 0.85
+    treaty: 0.9
+    parliament: 0.85
+    diplomacy: 0.9
+    climate: 0.8
+    policy: 0.75
+    energy: 0.75
+  markets:
+    stock: 0.85
+    treasury: 0.9
+    inflation: 0.9
+    central bank: 0.95
+    earnings: 0.85
+    fed: 0.8
+    equity: 0.85
+  weather:
+    forecast: 0.95
+    monsoon: 0.95
+    heatwave: 0.95
+    temperature: 0.85
+    storm: 0.85
+    rainfall: 0.9
+noise:
+  - sponsored
+  - advertisement
+  - affiliate deal
+  - promo code
+  - giveaway
+  - click here
+  - subscribe now
+  - celebrity gossip
+  - horoscope

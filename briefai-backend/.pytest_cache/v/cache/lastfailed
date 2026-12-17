@@ -1,0 +1,3 @@
+{
+  "tests/test_briefing_service.py::test_briefing_service_fetches_user_language_and_voice_and_caches_per_language": true
+}

@@ -1,0 +1,1 @@
+"""BriefAI test suite."""
